@@ -1,0 +1,6 @@
+{
+  "name": "fooding",
+  "description": "A food delivery app owned and crafted by Ravi Kumar under the Natural Tones theme, with robust authentication, restaurant searching, delicious organic options, and real-time order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
